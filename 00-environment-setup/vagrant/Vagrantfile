@@ -1,0 +1,54 @@
+
+
+Vagrant.configure("2") do |config|
+
+  config.vm.box = "ubuntu/jammy64"
+
+
+  nodes = [
+    {
+      name: "cka-control-plane",
+      ip: "192.168.56.10",
+      cpu: 2,
+      memory: 4096
+    },
+    {
+      name: "cka-worker-01",
+      ip: "192.168.56.11",
+      cpu: 2,
+      memory: 4096
+    },
+    {
+      name: "cka-worker-02",
+      ip: "192.168.56.12",
+      cpu: 2,
+      memory: 4096
+    }
+  ]
+
+
+  nodes.each do |node|
+
+    config.vm.define node[:name] do |machine|
+
+      machine.vm.hostname = node[:name]
+
+      machine.vm.network "private_network",
+        ip: node[:ip]
+
+
+      machine.vm.provider "virtualbox" do |vb|
+
+        vb.name = node[:name]
+
+        vb.cpus = node[:cpu]
+
+        vb.memory = node[:memory]
+
+      end
+
+    end
+
+  end
+
+end
