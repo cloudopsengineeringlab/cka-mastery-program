@@ -1,74 +1,77 @@
 # 🚀 CKA Mastery Program
 
-> Master Kubernetes. Pass CKA. Build Cloud Native Skills.
+> Maîtrisez Kubernetes. Réussissez la CKA. Développez vos compétences Cloud Native.
 
-A complete hands-on preparation program for the **Certified Kubernetes Administrator (CKA)** certification.
+Un programme complet de préparation pratique à la certification **Certified Kubernetes Administrator (CKA)**.
 
-This repository provides Kubernetes labs, troubleshooting scenarios, cluster administration exercises, and real-world DevOps practices designed to help engineers build strong Kubernetes administration skills.
-
----
-
-## 🎯 Purpose
-
-The goal of this project is to provide a practical and structured learning path for:
-
-- Kubernetes administrators
-- DevOps engineers
-- Cloud engineers
-- System administrators
-- Engineers preparing for the CKA certification
-
-The program focuses on real-world Kubernetes operations rather than only theoretical concepts.
+Ce repository propose des labs Kubernetes, des scénarios de troubleshooting, des exercices d'administration de clusters et des pratiques DevOps proches des environnements professionnels afin d'aider les ingénieurs à développer de solides compétences en administration Kubernetes.
 
 ---
 
-# 🏗️ Learning Path
+# 🎯 Objectif
+
+L'objectif de ce projet est de fournir un parcours d'apprentissage pratique et structuré destiné aux :
+
+- Administrateurs Kubernetes
+- Ingénieurs DevOps
+- Ingénieurs Cloud
+- Administrateurs systèmes
+- Ingénieurs préparant la certification CKA
+
+Le programme met l'accent sur les opérations Kubernetes réelles plutôt que sur des concepts uniquement théoriques.
+
+---
+
+# 🏗️ Parcours d'apprentissage
+
 CKA Mastery Program
 
-00 - Environment Setup
+00 - Préparation de l'environnement
 |
-01 - Kubernetes Fundamentals
+01 - Fondamentaux Kubernetes
 |
-02 - kubectl Mastery
+02 - Maîtrise de kubectl
 |
-03 - Workloads Management
+03 - Gestion des Workloads
 |
-04 - Scheduling
+04 - Scheduling Kubernetes
 |
-05 - Networking
+05 - Réseau Kubernetes
 |
-06 - Storage
+06 - Stockage Kubernetes
 |
-07 - Security
+07 - Sécurité Kubernetes
 |
-08 - Cluster Administration
+08 - Administration de cluster
 |
-09 - Troubleshooting
+09 - Troubleshooting Kubernetes
 |
-10 - Mock Exams
+10 - Examens blancs
 
 
 ---
 
 # 📚 Modules
 
-## 00 - Environment Setup
+## 00 - Préparation de l'environnement
 
-Build a complete Kubernetes laboratory environment:
+Construire un environnement laboratoire Kubernetes complet :
 
-- Virtual machines with Vagrant
-- kubeadm cluster installation
-- containerd runtime
-- CNI configuration
-- kubectl configuration
+- Machines virtuelles avec Vagrant
+- Installation d'un cluster avec kubeadm
+- Runtime containerd
+- Configuration CNI
+- Configuration de kubectl
 
 
-## 01 - Kubernetes Fundamentals
+---
 
-Understand Kubernetes architecture:
+## 01 - Fondamentaux Kubernetes
 
-- Control Plane components
-- Worker nodes
+Comprendre l'architecture Kubernetes :
+
+- Composants du Control Plane
+- Worker Nodes
 - API Server
 - Scheduler
 - Controller Manager
@@ -77,21 +80,25 @@ Understand Kubernetes architecture:
 - Container Runtime
 
 
-## 02 - kubectl Mastery
+---
 
-Become efficient with kubectl:
+## 02 - Maîtrise de kubectl
 
-- Resource management
-- YAML generation
-- Resource inspection
-- Logs
+Devenir efficace avec kubectl :
+
+- Gestion des ressources Kubernetes
+- Génération de fichiers YAML
+- Inspection des ressources
+- Consultation des logs
 - Debugging
-- Troubleshooting commands
+- Commandes de troubleshooting
 
 
-## 03 - Workloads Management
+---
 
-Manage Kubernetes workloads:
+## 03 - Gestion des Workloads
+
+Gérer les workloads Kubernetes :
 
 - Pods
 - ReplicaSets
@@ -102,21 +109,25 @@ Manage Kubernetes workloads:
 - CronJobs
 
 
-## 04 - Scheduling
+---
 
-Master Kubernetes scheduling:
+## 04 - Scheduling Kubernetes
 
-- Labels and selectors
-- Node selectors
-- Node affinity
-- Pod affinity
-- Taints and tolerations
-- Priority classes
+Maîtriser la planification des workloads :
+
+- Labels et Selectors
+- Node Selectors
+- Node Affinity
+- Pod Affinity
+- Taints et Tolerations
+- Priority Classes
 
 
-## 05 - Networking
+---
 
-Understand Kubernetes networking:
+## 05 - Réseau Kubernetes
+
+Comprendre le réseau Kubernetes :
 
 - Services
 - ClusterIP
@@ -128,114 +139,131 @@ Understand Kubernetes networking:
 - NetworkPolicies
 
 
-## 06 - Storage
+---
 
-Manage Kubernetes storage:
+## 06 - Stockage Kubernetes
+
+Gérer le stockage Kubernetes :
 
 - Volumes
-- Persistent Volumes
-- Persistent Volume Claims
+- Persistent Volumes (PV)
+- Persistent Volume Claims (PVC)
 - Storage Classes
 
 
-## 07 - Security
+---
 
-Secure Kubernetes clusters:
+## 07 - Sécurité Kubernetes
 
-- Authentication
-- Authorization
+Sécuriser les clusters Kubernetes :
+
+- Authentification
+- Autorisation
 - RBAC
 - Service Accounts
 - Security Contexts
 
 
-## 08 - Cluster Administration
+---
 
-Operate Kubernetes clusters:
+## 08 - Administration de cluster
+
+Administrer des clusters Kubernetes :
 
 - kubeadm
-- etcd backup and restore
-- Cluster upgrade
-- Certificates
-- Node maintenance
+- Sauvegarde et restauration d'etcd
+- Mise à niveau du cluster
+- Certificats
+- Maintenance des Nodes
 
-
-## 09 - Troubleshooting
-
-Develop Kubernetes troubleshooting skills:
-
-- Application failures
-- Pod failures
-- Node issues
-- Network problems
-- Storage issues
-
-
-## 10 - Mock Exams
-
-Practice with realistic scenarios:
-
-- Timed exercises
-- Troubleshooting challenges
-- Full CKA simulations
 
 ---
 
-# 🧪 Labs Philosophy
+## 09 - Troubleshooting Kubernetes
 
-Each laboratory follows a practical approach:
+Développer les compétences de diagnostic Kubernetes :
+
+- Problèmes applicatifs
+- Échecs de Pods
+- Problèmes Nodes
+- Problèmes réseau
+- Problèmes de stockage
+
+
+---
+
+## 10 - Examens blancs
+
+S'entraîner avec des scénarios réalistes :
+
+- Exercices chronométrés
+- Challenges de troubleshooting
+- Simulations complètes de l'examen CKA
+
+---
+
+# 🧪 Philosophie des Labs
+
+Chaque laboratoire suit une approche pratique :
 LAB-XXX
 
-├── Objective
-├── Scenario
-├── Requirements
-├── Tasks
-├── Expected Result
-├── Hints
+├── Objectif
+├── Scénario
+├── Prérequis
+├── Tâches
+├── Résultat attendu
+├── Indications
 └── Solution
 
-Example:
+
+
+Exemple :
 
 LAB-001
 
-Create a Kubernetes Pod.
+Créer un Kubernetes Pod.
 
-Objective:
-Create an nginx Pod in a dedicated namespace.
+Objectif :
+Créer un Pod nginx dans un namespace dédié.
 
-Skills:
+Compétences :
 
 kubectl
 namespaces
 pods
 
-Time target:
+Temps cible :
 2 minutes
 
 
 ---
 
-# 🖥️ Lab Environment
+# 🖥️ Environnement de laboratoire
 
-Recommended environment:
+Environnement recommandé :
+             Control Plane
 
-Control Plane
+               Ubuntu 22.04
+               kubeadm
+               containerd
 
-Ubuntu 22.04
-kubeadm
-containerd
-    |
-    |
-Worker Node 01
+                    |
+                    |
 
-Worker Node 02
+          Worker Node 01
+
+                    |
+
+          Worker Node 02
 
 
-Minimum resources:
+---
 
-- CPU: 4 cores
-- RAM: 16 GB
-- Disk: 50 GB
+## Ressources minimales
+
+- CPU : 4 cœurs
+- RAM : 16 Go
+- Disque : 50 Go
 
 ---
 
@@ -249,11 +277,11 @@ Minimum resources:
 - YAML
 - Helm
 - Git
-- DevOps practices
+- Pratiques DevOps
 
 ---
 
-# 👨‍💻 Author
+# 👨‍💻 Auteur
 
 **Sigmund Mayitoukou**
 
@@ -263,16 +291,16 @@ CloudOps Engineering Lab
 
 ---
 
-# ⭐ Project Status
+# ⭐ État du projet
 
-🚧 Currently under active development.
+🚧 Projet actuellement en développement actif.
 
-New Kubernetes labs, scenarios, and exercises will be added regularly.
+De nouveaux labs Kubernetes, scénarios et exercices seront ajoutés régulièrement.
 
 ---
 
-# 📌 Disclaimer
+# 📌 Avertissement
 
-This project is an independent learning resource created to help engineers develop Kubernetes administration skills.
+Ce projet est une ressource d'apprentissage indépendante créée pour aider les ingénieurs à développer leurs compétences en administration Kubernetes.
 
-It is not affiliated with the Cloud Native Computing Foundation (CNCF) or the Linux Foundation.
+Ce projet n'est pas affilié à la **Cloud Native Computing Foundation (CNCF)** ni à la **Linux Foundation**.
